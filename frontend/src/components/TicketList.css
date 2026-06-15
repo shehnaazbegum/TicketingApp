@@ -1,0 +1,90 @@
+div:has(> .Ticket_Button) {
+  max-width: 800px;
+  margin: 40px auto;
+  padding: 20px;
+  font-family: Arial, sans-serif;
+}
+
+.ticket-list h2 {
+  text-align: center;
+  margin-bottom: 30px;
+  color: #333;
+}
+
+div:has(> .Ticket_Button) > div {
+  background-color: #fefefe;
+  border: 1px solid #ddd;
+  border-radius: 12px;
+  padding: 20px;
+  margin-bottom: 20px;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.08);
+}
+
+div:has(> .Ticket_Button) > div h3 {
+  margin-top: 0;
+  color: #007bff;
+}
+
+div:has(> .Ticket_Button) > div p {
+  margin: 8px 0;
+  color: #555;
+}
+
+.Ticket_Button {
+  margin-top: 15px;
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.Ticket_Button button {
+  padding: 10px 14px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: background-color 0.2s ease;
+}
+
+.Ticket_Button button:hover {
+  opacity: 0.9;
+}
+
+.Ticket_Button button:nth-child(1) {
+  background-color: #4A5343;
+  color: #fff;
+}
+
+.Ticket_Button button:nth-child(2) {
+  background-color: #A38F75;
+  color: #000000;
+}
+
+.Ticket_Button button:nth-child(3) {
+  background-color: #D4C5B9;
+  color: #000000;
+}
+
+.status-badge {
+  padding: 5px 10px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: bold;
+  display: inline-block;
+  margin-left: 5px;
+}
+
+.status-open {
+  background-color: #007bff;
+  color: white;
+}
+
+.status-in-progress {
+  background-color: #ffc107;
+  color: #000;
+}
+
+.status-resolved {
+  background-color: #28a745;
+  color: white;
+}
